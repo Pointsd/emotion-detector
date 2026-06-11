@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotion Detector</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="static/mywebscript.js"></script>
+</head>
+<body>
+    <h1 style="text-align:center;">Emotion Detection Application</h1>
+    <div style="text-align:center;">
+        <textarea id="textToAnalyze" rows="4" cols="50"
+            placeholder="Type a statement here..."></textarea>
+        <br><br>
+        <button class="btn btn-primary" onclick="RunSentimentAnalysis()">
+            Run Sentiment Analysis
+        </button>
+        <br><br>
+        <p>Result: <span id="system_response"></span></p>
+    </div>
+</body>
+</html>
